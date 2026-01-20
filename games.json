@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Cyberpunk 2077",
+    "genre": "RPG",
+    "platform": "PC",
+    "release_year": 2020
+  },
+  {
+    "title": "Elden Ring",
+    "genre": "Action RPG",
+    "platform": "PC",
+    "release_year": 2022
+  },
+  {
+    "title": "Baldur's Gate 3",
+    "genre": "RPG",
+    "platform": "PC",
+    "release_year": 2023
+  },
+  {
+    "title": "Hogwarts Legacy",
+    "genre": "Action RPG",
+    "platform": "PC",
+    "release_year": 2023
+  },
+  {
+    "title": "Starfield",
+    "genre": "RPG",
+    "platform": "PC",
+    "release_year": 2023
+  }
+]
